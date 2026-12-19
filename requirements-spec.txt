@@ -1,0 +1,2 @@
+# Abhängigkeit für die v0.5-Spezifikationsprüfungen in .venv-spec
+jsonschema==4.26.0

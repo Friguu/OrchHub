@@ -1,0 +1,20 @@
+PASS timer 86400
+PASS timer 86400.00000000000000001
+PASS timer 86399.999
+PASS timer 86399.9999999999999999
+PASS timer 0.001
+PASS timer 0.0001
+PASS timer 1e999
+PASS timer 1e-999
+PASS timer 1.2340000
+PASS timer 1e-3
+PASS timer NaN
+PASS timer 0
+PASS exact project cap
+PASS exact project cap accepted
+PASS finding IDs duplicate
+PASS finding IDs duplicate after trim
+PASS finding IDs unique
+PASS human conflict independent of active index
+PASS second active run rejected
+19 illustrative probes passed; not Foundation/Windows/Feasibility tests

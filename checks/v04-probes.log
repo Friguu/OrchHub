@@ -1,0 +1,30 @@
+PASS episode dispatch without run
+PASS no duplicate dispatch
+PASS acceptance dispatch without run
+PASS project action dispatch without run
+PASS pending deadline reached
+PASS pending deadline exceeded
+PASS stale owner rejected
+PASS membership conflict rejected
+PASS unknown membership action holds guard
+PASS diagnosis dispatch after evidence
+PASS bug self reference
+PASS bug two-cycle
+PASS bug chain
+PASS cycle on relink
+PASS three-cycle
+PASS valid graph preserved
+PASS missing verification denies pass
+PASS missing executed check denies pass
+PASS required check pass
+PASS required check failure
+PASS marker missing
+PASS transition missing despite done
+PASS early done
+PASS done before local finalization
+PASS unproven actor
+PASS awaiting human
+PASS equal release and approval
+PASS same schema old validator rejected
+PASS no approval rejected
+29 illustrative v0.4 probes passed; not production tests or Feasibility evidence

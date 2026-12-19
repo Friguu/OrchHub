@@ -1,0 +1,50 @@
+# Lokale Python- und Node-Umgebungen
+/.venv-spec/
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Temporäre Spike-Repos, Datenbanken und Artefakte
+/.spike-tmp/
+/tmp/
+/build/
+/dist/
+*.tmp
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.log
+!/checks/schema-validation.log
+!/checks/contract-probes.log
+!/checks/v04-probes.log
+!/checks/v05-probes.log
+
+# Lokale Zugangsdaten und Umgebungsvariablen
+.env
+.env.*
+.envrc
+.aws/
+.ssh/
+secrets/
+credentials.json
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Lokale Editor- und Betriebssystemdateien
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

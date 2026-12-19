@@ -1,0 +1,67 @@
+PASS metaschema fix-result.schema.json
+PASS metaschema implementation-result.schema.json
+PASS metaschema issue.schema.json
+PASS metaschema review-result.schema.json
+PASS example bug.example.md
+PASS example issue.example.md
+PASS issue rejects unknown field
+PASS issue rejects V1 version
+PASS issue rejects repository override
+PASS issue rejects shell verification
+PASS issue rejects auto commit
+PASS issue rejects unknown provider
+PASS issue rejects rounds zero
+PASS issue rejects rounds null
+PASS issue rejects rounds boolean
+PASS issue rejects rounds over cap
+PASS issue rejects timeout over cap
+PASS issue rejects priority type
+PASS issue rejects empty criteria
+PASS issue rejects numeric overflow
+PASS issue preserves null/false/empty array
+PASS implementation completed
+PASS implementation blocked structurally valid (not success)
+PASS implementation rejects null summary
+PASS implementation rejects bad nested test
+PASS implementation rejects bad files
+PASS implementation rejects failed test on completed
+PASS implementation rejects open points on completed
+PASS implementation rejects unknown status
+PASS implementation rejects null version
+PASS implementation rejects actually missing version
+PASS implementation rejects blocked without reason
+PASS implementation rejects blocked whitespace reason
+PASS implementation rejects whitespace summary
+PASS fix completed
+PASS fix blocked structurally valid (not success)
+PASS fix rejects null summary
+PASS fix rejects bad nested test
+PASS fix rejects bad files
+PASS fix rejects failed test on completed
+PASS fix rejects open points on completed
+PASS fix rejects unknown status
+PASS fix rejects null version
+PASS fix rejects actually missing version
+PASS fix rejects blocked without reason
+PASS fix rejects blocked whitespace reason
+PASS fix rejects whitespace summary
+PASS review positive
+PASS review negative
+PASS review rejects missing version
+PASS review rejects null version
+PASS review rejects false without evidence
+PASS review rejects empty finding id
+PASS review rejects whitespace evidence
+PASS review rejects empty description
+PASS review rejects file absent with nonzero line
+PASS review rejects failed test empty details
+PASS review rejects missing passed
+PASS review rejects null passed
+PASS review rejects positive with findings
+PASS review rejects positive with failed tests
+PASS review rejects bad limitations
+PASS review rejects bad finding line
+PASS review rejects legacy brain_updates
+PASS review negative with failed test
+PASS review negative with unlocated finding
+66 probes passed; structural tests only

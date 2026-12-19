@@ -1,0 +1,25 @@
+PASS unknown blocks handover
+PASS old membership claim blocked
+PASS new membership claim blocked
+PASS independent issue still claimable
+PASS reconciled owner handover
+PASS stale owner rejected
+PASS new owner now claimable
+PASS claim attempt 1
+PASS claim attempt 2
+PASS claim attempt 3
+PASS fourth attempt denied
+PASS persisted cap reached
+PASS known exhaustion terminal
+PASS claim deadline denies dispatch
+PASS claim prior to deadline
+PASS unknown cannot dispatch
+PASS wrong early Done correction denied
+PASS Agent Review correction allowed
+PASS unknown write blocks correction
+PASS changed SHA blocks resume
+PASS no placeholder preview
+PASS unknown predecessor blocks
+PASS real predecessor key
+PASS changed payload needs new approval
+24 illustrative v0.5 probes passed; not Foundation/Windows/Feasibility tests
